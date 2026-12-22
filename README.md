@@ -6,10 +6,8 @@ Qatrati is a mobile reminder project for medication and eye drops, with Arabic a
 
 | Repository | Contents |
 | --- | --- |
-| `qatrati-app` | React Native and Expo application, local data storage, notification logic and Android build instructions |
+| [qatrati-app](https://github.com/0xDraculus/qatrati-app) | React Native and Expo application, local data storage, notification logic and Android build instructions |
 | `qatrati-app2` | This guide to the related repositories |
-| `qatrati-app2v` | Android build workflow for an earlier Kotlin project |
+| [qatrati-app2v](https://github.com/0xDraculus/qatrati-app2v) | Android build workflow for an earlier Kotlin project |
 
-For the mobile app, look for `qatrati-mobile-expo` in `qatrati-app`. This repository contains documentation only and has no installable package.
-
-[Browse accessible Qatrati repositories](https://github.com/0xDraculus?tab=repositories&q=qatrati)
+To run the app, start with the [mobile development guide](https://github.com/0xDraculus/qatrati-app/blob/main/qatrati-mobile-expo/README.md). This repository contains documentation only. You can also review the [Android build workflow](https://github.com/0xDraculus/qatrati-app/actions/workflows/build-apk.yml).
